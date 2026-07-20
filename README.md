@@ -6,6 +6,11 @@ Blind test cases for [AutoProver](https://app.certora.com/).
 
 Do not use `main` as an AutoProver input — it only contains the index and commit table.
 
+## Index
+
+- [100 case branches](COMMIT_TABLE.md)
+- Machine-readable: [commit_table.json](commit_table.json)
+
 ## How to run a case
 
 1. Open https://app.certora.com/
